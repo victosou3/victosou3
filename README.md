@@ -1,8 +1,6 @@
 ![Victor Souza — Desenvolvedor Full Stack](https://github.com/victosou3/victosou3/raw/f7a0695ce83a6500efdeff94b97604e70541b1ed/assets/banner.svg)
 
-Sou o Victor, desenvolvedor full stack. Trabalho com **React, Next.js e TypeScript** e tenho conhecimentos em **Node.js**.
-
-Aqui reúno meus projetos pessoais e trabalhos do Grupo Vannuchi.
+Sou o Victor, tenho 21 anos e sou natural de Santos, SP. Sou desenvolvedor full stack e gosto de aprender na prática, criando projetos e entendendo como as coisas funcionam. Fora do código, gosto de jogar TCGs, montar quebra-cabeças, ouvir música e ler.
 
 ### Tecnologias
 
