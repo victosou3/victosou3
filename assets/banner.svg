@@ -1,29 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title">
 <title id="title">Victor Souza — Desenvolvedor web</title>
-<desc id="desc">Capa vinho e dourada com flor de lótus em traços finos.</desc>
-<defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#210F17"/><stop offset=".58" stop-color="#4C1728"/><stop offset="1" stop-color="#791F36"/></linearGradient>
-<linearGradient id="gold"><stop stop-color="#C49151"/><stop offset=".5" stop-color="#F1D6A1"/><stop offset="1" stop-color="#BD8B49"/></linearGradient>
-<radialGradient id="light"><stop stop-color="#DC9C67" stop-opacity=".13"/><stop offset="1" stop-color="#DC9C67" stop-opacity="0"/></radialGradient>
-<pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#E6C789" opacity=".08"/></pattern>
-</defs>
-<rect width="1200" height="360" rx="18" fill="url(#bg)"/>
-<rect x="1" y="1" width="1198" height="358" rx="17" fill="url(#dots)" stroke="#B9884D" stroke-opacity=".3"/>
-<circle cx="995" cy="175" r="255" fill="url(#light)"/>
-<path d="M60 61h44M60 61v28M1140 299h-44M1140 299v-28" fill="none" stroke="#CFAC70" stroke-opacity=".7"/>
-<text x="64" y="100" fill="#D4B27B" font-family="Arial,sans-serif" font-size="13" letter-spacing="5">DESENVOLVIMENTO WEB</text>
-<text x="60" y="174" fill="#FFF5E6" font-family="Georgia,serif" font-size="66" letter-spacing="-1">Victor Souza</text>
-<text x="64" y="216" fill="#E4CDD0" font-family="Arial,sans-serif" font-size="20">Interfaces e aplicações para negócios.</text>
-<path d="M64 244h54" stroke="url(#gold)" stroke-width="2"/>
-<text x="64" y="282" fill="#D4B27B" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">REACT  /  NEXT.JS  /  TYPESCRIPT</text>
-<g fill="none" stroke="url(#gold)" stroke-width="1.3" transform="translate(982 177)">
-<circle r="108" stroke-opacity=".17"/><circle r="88" stroke-opacity=".28"/>
-<path d="M0 58C-48 23-38-31 0-74C38-31 48 23 0 58Z"/>
-<path d="M0 58C-65 52-95 12-80-43C-22-37 7 0 0 58Z"/>
-<path d="M0 58C65 52 95 12 80-43C22-37-7 0 0 58Z"/>
-<path d="M0 58C-65 80-113 48-117 5C-65-7-21 14 0 58Z" stroke-opacity=".75"/>
-<path d="M0 58C65 80 113 48 117 5C65-7 21 14 0 58Z" stroke-opacity=".75"/>
-<path d="M-81 84Q0 105 81 84" stroke-opacity=".4"/>
-<path d="M0-111v-9M0 111v9M-111 0h-9M111 0h9" stroke-opacity=".5"/>
-</g>
+<rect width="1200" height="300" rx="10" fill="#111318"/>
+<rect x="1" y="1" width="1198" height="298" rx="9" fill="none" stroke="#2B2E36"/>
+<path d="M1 44h1198" stroke="#2B2E36"/>
+<g fill="#51545E"><circle cx="25" cy="23" r="4"/><circle cx="42" cy="23" r="4"/><circle cx="59" cy="23" r="4"/></g>
+<text x="88" y="28" fill="#858A95" font-family="monospace" font-size="12">victosou3 / profile</text>
+<rect x="48" y="86" width="4" height="96" fill="#B4313D"/>
+<text x="72" y="113" fill="#B8BCC6" font-family="monospace" font-size="14">Desenvolvedor web</text>
+<text x="68" y="179" fill="#F2F3F5" font-family="Arial,Helvetica,sans-serif" font-size="64" font-weight="700" letter-spacing="-2">Victor Souza<tspan fill="#B4313D">.</tspan></text>
+<text x="72" y="232" fill="#9B9FAA" font-family="monospace" font-size="15">React · Next.js · TypeScript · Node.js</text>
+<text x="935" y="194" fill="#242831" font-family="monospace" font-size="110" font-weight="700">&lt;/&gt;</text>
+<path d="M934 227h62" stroke="#B4313D" stroke-width="3"/>
 </svg>
