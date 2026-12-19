@@ -1,4 +1,4 @@
-![Victor Souza — Desenvolvedor web](./assets/banner.svg)
+![Victor Souza — Desenvolvedor web](https://github.com/victosou3/victosou3/raw/d9bdaaf675bd22669681c04426fa152163c6b468/assets/banner.svg)
 
 Sou o Victor, desenvolvedor web. Trabalho com **React, Next.js e TypeScript** e tenho conhecimentos em **Node.js**.
 
