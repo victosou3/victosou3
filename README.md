@@ -6,7 +6,7 @@ Aqui reúno meus projetos pessoais e trabalhos do Grupo Vannuchi.
 
 ### Tecnologias
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,ts,js,tailwind,html,css,postgres,prisma,git&amp;theme=dark" alt="React, Next.js, Node.js, TypeScript, JavaScript, Tailwind CSS, HTML, CSS, PostgreSQL, Prisma e Git" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,ts,js,tailwind,html,css,postgres&amp;theme=dark" alt="React, Next.js, Node.js, TypeScript, JavaScript, Tailwind CSS, HTML, CSS e PostgreSQL" />
 
 ### Projetos
 
